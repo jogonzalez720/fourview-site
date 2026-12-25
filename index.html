@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FourView — Browse four web pages at once | LILLOS LTD</title>
+  <meta name="description" content="FourView is a multi-pane web browser by LILLOS LTD. Open up to four web pages on one screen, each in its own pane with its own sign-in.">
+  <link rel="icon" type="image/png" href="app-icon.png">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0e13;
+      --panel: #12161d;
+      --panel-2: #171c25;
+      --text: #f2f5f7;
+      --muted: #aab4bf;
+      --line: #2a323d;
+      --accent: #8fd0ff;
+      --max: 880px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: var(--accent); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .wrap { width: min(100% - 32px, var(--max)); margin: 0 auto; }
+    header {
+      padding: 56px 0 40px;
+      border-bottom: 1px solid var(--line);
+      background: radial-gradient(circle at top left, #1b3448 0, transparent 38%), var(--bg);
+    }
+    .app-icon { width: 92px; height: 92px; border-radius: 20px; display: block; margin-bottom: 20px; }
+    .brand {
+      margin: 0 0 10px; color: var(--accent); font-size: 0.82rem; font-weight: 700;
+      letter-spacing: 0.14em; text-transform: uppercase;
+    }
+    h1 { margin: 0; font-size: clamp(2.6rem, 10vw, 4.6rem); line-height: 0.98; letter-spacing: -0.045em; }
+    .pitch { max-width: 650px; margin: 18px 0 0; color: var(--muted); font-size: clamp(1.08rem, 3vw, 1.3rem); }
+    nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    nav a {
+      display: inline-block; padding: 9px 13px; border: 1px solid var(--line);
+      border-radius: 999px; background: var(--panel); color: var(--text);
+      text-decoration: none; font-weight: 650;
+    }
+    nav a:hover { background: var(--panel-2); }
+    main { padding: 28px 0 54px; }
+    section { padding: 28px 0; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    h2 { margin: 0 0 14px; font-size: clamp(1.5rem, 5vw, 2.1rem); line-height: 1.15; letter-spacing: -0.025em; }
+    p, li { color: var(--muted); }
+    p { margin: 0 0 13px; }
+    ul { margin: 8px 0 16px; padding-left: 1.25rem; }
+    li { margin: 7px 0; }
+    strong { color: var(--text); }
+    footer { padding: 24px 0 38px; color: var(--muted); border-top: 1px solid var(--line); font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <img class="app-icon" src="app-icon.png" alt="FourView app icon">
+      <p class="brand">By LILLOS LTD</p>
+      <h1>FourView</h1>
+      <p class="pitch">Up to four web pages on one screen — each in its own pane, with its own address bar and its own sign-in.</p>
+      <nav aria-label="Site pages">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>Four pages. One screen. No tab-switching.</h2>
+      <p>FourView is a web browser that puts real pages side by side. Compare prices without flipping back and forth. Watch a video in one pane while you read in another. Keep a work account signed in beside a personal account — even two accounts on the same website, one in each pane.</p>
+      <ul>
+        <li><strong>Four layouts:</strong> Quad (four panes), Duo (two), Trio (three), and Focus (one big pane, the rest a tap away).</li>
+        <li><strong>Separate sign-ins per pane:</strong> each pane keeps its own cookies and logins, stored on your device.</li>
+        <li><strong>Session restore:</strong> close the app and your panes reopen on the pages you left.</li>
+        <li><strong>Typing mode:</strong> the pane you type in moves out from behind the keyboard, so you never type into a sliver.</li>
+        <li><strong>Light, Dark, or follow your phone.</strong></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Pricing, stated plainly</h2>
+      <p>FourView is <strong>free</strong>, with ads on the start screen and in Settings only — never over the pages you are browsing, and no pop-up ads. Some ads promote LILLOS LTD's own products.</p>
+      <ul>
+        <li><strong>No-Ads Month Pass — $0.99:</strong> no ads for 30 days. No auto-renew; buy it again only if you want another month.</li>
+        <li><strong>FourView Pro — $4.99, paid once:</strong> removes ads for good.</li>
+      </ul>
+      <p>No account. FourView does not collect your browsing history — your pages, settings, and sign-ins stay on your device. See the <a href="privacy.html">Privacy Policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>Help</h2>
+      <p>Questions or problems? Visit the <a href="support.html">Support page</a> or email <a href="mailto:Joe@lillosltd.com">Joe@lillosltd.com</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 LILLOS LTD. FourView is a product of LILLOS LTD.</div>
+  </footer>
+</body>
+</html>
